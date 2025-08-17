@@ -1,0 +1,20 @@
+[package]
+name = "audio_video_buffer"
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+audio_video_buffer = { path = "." }
+
+
+
+[dependencies]
+thiserror = "2"
+
+[workspace]
+
+[[example]]
+name = "audio_processor"
+
+[[test]]
+name = "integration_tests"
