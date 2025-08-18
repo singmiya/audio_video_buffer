@@ -87,13 +87,13 @@ impl VideoFrame {
     }
 
     // 计算像素大小
-    fn calculate_size(&self) -> usize {
-        match self.format {
-            VideoFormat::YUV420P => (self.width * self.height * 3 / 2) as usize,
-            VideoFormat::RGB24 => (self.width * self.height * 3) as usize,
-            VideoFormat::RGBA => (self.width * self.height * 4) as usize,
-        }
-    }
+    // fn calculate_size(&self) -> usize {
+    //     match self.format {
+    //         VideoFormat::YUV420P => (self.width * self.height * 3 / 2) as usize,
+    //         VideoFormat::RGB24 => (self.width * self.height * 3) as usize,
+    //         VideoFormat::RGBA => (self.width * self.height * 4) as usize,
+    //     }
+    // }
 }
 
 // impl Drop for VideoFrame {
